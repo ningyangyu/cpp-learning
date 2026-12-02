@@ -11,5 +11,6 @@
     cout << "&p=" << &p << endl;
 
     *p=20;
-    cout << "after *p=20,a=" << a <<endl; 
+    cout << "after *p=20,a=" << a <<endl;
+    return 0; 
  }
